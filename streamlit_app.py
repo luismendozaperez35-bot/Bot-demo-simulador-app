@@ -9,6 +9,15 @@ Herramienta educativa: no es asesoría financiera ni promete ganancias.
 import pandas as pd
 import requests
 import streamlit as st
+from logica import (
+    ZONA_HORARIA,
+    calcular_comisiones,
+    datos_ejemplo,
+    ema,
+    lectura,
+    resultado_por_operacion,
+    rsi,
+)
 # ───────────────────────── Textos editables ─────────────────────────
 NOMBRE_CURSO = "CURSO PRÁCTICO DE PYTHON CON DATOS DEL MERCADO (CÓDIGO EDUCATIVO)"
 AUTOR = "santiago uriel mendez arriaga"
